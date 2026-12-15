@@ -1,0 +1,25 @@
+.container{
+    
+    width: 500px;
+    height: 500px;
+    background: rgb(99, 159, 199);
+    border: 50px solid blue;
+    
+    padding: 50px blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.poo{
+    width: 100px;
+    height: 100px;
+    background: rgb(202, 142, 142);
+    border: 20px solid brown;
+    padding: 60px brown;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+}
