@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;1,900&display=swap');
+body {
+  margin: 0;
+  background: #eee;
+  font-family: Besley, serif;
+}
+
+.header{
+    display: flex;
+    background: whitesmoke;
+    padding: 8px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.links{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    color: rgb(153, 76, 226);
+    display: flex;
+    gap: 1rem;
+    justify-content: flex-start;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: 900;
+    font-style: italic;
+    color: rgb(153, 76, 226); 
+    padding: 32px;
+}
+
+.nav-group{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+
+a{
+    text-decoration: none;
+    color: rgb(153, 76, 226);
+}
+
+button{
+    border: none;
+    border-radius: 8px;
+    background: rgb(153, 76, 226);
+    color: white;
+    padding: 8px 24px;
+}
+
+.circle{
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    background-color: rgb(153, 76, 226);
+    box-shadow: inset 2px 2px 4px rgba(0,0,0,.5);
+}
